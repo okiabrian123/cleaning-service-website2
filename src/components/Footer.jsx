@@ -23,7 +23,7 @@ const Footer = () => {
         <div>
           <h4 className="font-semibold mb-4">Email</h4>
           <ul className="space-y-2 text-sm text-gray-600 dark:text-gray-400">
-            <li><Link className="hover:text-primary" to="/contact">Privacy Policy</Link></li>
+            <li><Link className="hover:text-primary" to="/privacy-policy">Privacy Policy</Link></li>
             <li><Link className="hover:text-primary" to="/">Blog</Link></li>
           </ul>
         </div>
