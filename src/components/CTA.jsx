@@ -2,7 +2,7 @@ import React from 'react';
 
 const CTA = ({ onOrderClick }) => {
   return (
-    <section className="bg-primary text-white text-center py-16 my-20 rounded-lg">
+    <section className="bg-primary w-[100%] text-white text-center py-16 my-20 rounded-lg">
       <h2 className="text-3xl font-bold mb-4">Ready for a Sparkling Clean Space Now?</h2>
       <p className="text-lg mb-8">Hassle-Free!</p>
       <button

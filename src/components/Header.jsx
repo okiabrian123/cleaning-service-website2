@@ -1,9 +1,9 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 
-const Header = () => {
+const Header = ({ onOrderClick }) => {
   return (
-    <header className="flex justify-between items-center py-6">
+    <header className="flex mx-auto px-4 justify-between items-center py-6">
       <Link to="/" className="flex items-center space-x-2">
         <span className="material-icons text-primary text-4xl">water_drop</span>
         <span className="font-bold text-xl">CLEAN SHINE</span>
@@ -15,7 +15,12 @@ const Header = () => {
         <Link className="hover:text-primary" to="/about">About Us</Link>
         <Link className="hover:text-primary" to="/contact">Contact</Link>
       </nav>
-      <Link className="bg-primary text-white font-semibold py-2 px-6 rounded-lg shadow-md hover:bg-opacity-90" to="/">BOOK NOW</Link>
+      <button
+        className="bg-primary text-white font-semibold py-2 px-6 rounded-lg shadow-md hover:bg-opacity-90"
+        onClick={onOrderClick}
+      >
+        BOOK NOW
+      </button>
     </header>
   );
 };

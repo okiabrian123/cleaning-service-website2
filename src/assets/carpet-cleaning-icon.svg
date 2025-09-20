@@ -1,0 +1,46 @@
+<svg width="24" height="24" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" class="text-primary">
+  <!-- Border -->
+  <rect width="24" height="24" fill="transparent" stroke="currentColor" stroke-width="1.5"/>
+  
+  <!-- Inner border -->
+  <rect x="2" y="2" width="20" height="20" fill="transparent" stroke="currentColor" stroke-width="1"/>
+  
+  <!-- Corner motifs -->
+  <circle cx="4" cy="4" r="0.8" fill="currentColor"/>
+  <circle cx="20" cy="4" r="0.8" fill="currentColor"/>
+  <circle cx="4" cy="20" r="0.8" fill="currentColor"/>
+  <circle cx="20" cy="20" r="0.8" fill="currentColor"/>
+  
+  <!-- Center motif -->
+  <circle cx="12" cy="12" r="1.5" fill="transparent" stroke="currentColor" stroke-width="0.5"/>
+  <circle cx="12" cy="12" r="0.5" fill="currentColor"/>
+  
+  <!-- Side motifs -->
+  <rect x="11.5" y="6" width="1" height="1" fill="currentColor"/>
+  <rect x="11.5" y="17" width="1" height="1" fill="currentColor"/>
+  <rect x="6" y="11.5" width="1" height="1" fill="currentColor"/>
+  <rect x="17" y="11.5" width="1" height="1" fill="currentColor"/>
+  
+  <!-- Simple fringe at bottom -->
+  <g transform="translate(0,22)">
+    <rect x="2.5" y="0" width="0.3" height="1.5" fill="currentColor"/>
+    <rect x="3.5" y="0" width="0.3" height="1.5" fill="currentColor"/>
+    <rect x="4.5" y="0" width="0.3" height="1.5" fill="currentColor"/>
+    <rect x="5.5" y="0" width="0.3" height="1.5" fill="currentColor"/>
+    <rect x="6.5" y="0" width="0.3" height="1.5" fill="currentColor"/>
+    <rect x="7.5" y="0" width="0.3" height="1.5" fill="currentColor"/>
+    <rect x="8.5" y="0" width="0.3" height="1.5" fill="currentColor"/>
+    <rect x="9.5" y="0" width="0.3" height="1.5" fill="currentColor"/>
+    <rect x="10.5" y="0" width="0.3" height="1.5" fill="currentColor"/>
+    <rect x="11.5" y="0" width="0.3" height="1.5" fill="currentColor"/>
+    <rect x="12.5" y="0" width="0.3" height="1.5" fill="currentColor"/>
+    <rect x="13.5" y="0" width="0.3" height="1.5" fill="currentColor"/>
+    <rect x="14.5" y="0" width="0.3" height="1.5" fill="currentColor"/>
+    <rect x="15.5" y="0" width="0.3" height="1.5" fill="currentColor"/>
+    <rect x="16.5" y="0" width="0.3" height="1.5" fill="currentColor"/>
+    <rect x="17.5" y="0" width="0.3" height="1.5" fill="currentColor"/>
+    <rect x="18.5" y="0" width="0.3" height="1.5" fill="currentColor"/>
+    <rect x="19.5" y="0" width="0.3" height="1.5" fill="currentColor"/>
+    <rect x="20.5" y="0" width="0.3" height="1.5" fill="currentColor"/>
+  </g>
+</svg>
